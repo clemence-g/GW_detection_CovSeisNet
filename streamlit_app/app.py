@@ -209,9 +209,9 @@ col1, col2, col3 = st.columns(3)
 
 with col1:
     st.subheader("Gravitational source")
-    tf = st.slider("Duration (s)", min_value=0.1, max_value=2.0, value=0.5, step=0.05)
+    tf = st.slider("Duration (s)", min_value=0.05, max_value=1.0, value=0.1, step=0.02)
     f0 = st.slider("f0 (Hz)", min_value=20, max_value=200, value=35, step=5)
-    f1 = st.slider("f1 (Hz)", min_value=200, max_value=1500, value=500, step=10)
+    f1 = st.slider("f1 (Hz)", min_value=200, max_value=1500, value=350, step=10)
     inclination = st.slider("Inclination (°)", min_value=0.0, max_value=180.0, value=30.0, step=5.0)
 
 with col2:
@@ -222,7 +222,7 @@ with col2:
 
 with col3:
     st.subheader("Date")
-    date = st.text_input("Date (ISO)", value="2024-01-01T00:00:00")
+    date = st.text_input("Date (ISO)", value="2027-01-01T00:00:00")
 
 # ==================================================
 # 3. CALCUL ET AFFICHAGE
