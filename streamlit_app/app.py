@@ -18,8 +18,8 @@ from scipy.constants import c
 mpl.rcParams["axes.formatter.use_mathtext"] = False
 mpl.rcParams["axes.unicode_minus"] = False
 
-st.set_page_config(page_title="Simulation Ondes Gravitationnelles", layout="wide")
-st.title("Signal gravitationnel mesuré par les trois détecteurs")
+st.set_page_config(page_title="Gravitational waves simulation", layout="wide")
+st.title("Gravitational signal measured by the three detectors")
 
 # ==================================================
 # 1. COLLE TES FONCTIONS ICI (NumPy / SciPy / Astropy)
@@ -208,14 +208,14 @@ def add_background(strain, size, t0, fs=4096):
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    st.subheader("Source gravitationnelle")
-    tf = st.slider("Durée (s)", min_value=0.1, max_value=2.0, value=0.5, step=0.05)
+    st.subheader("Gravitational source")
+    tf = st.slider("Duration (s)", min_value=0.1, max_value=2.0, value=0.5, step=0.05)
     f0 = st.slider("f0 (Hz)", min_value=20, max_value=200, value=35, step=5)
     f1 = st.slider("f1 (Hz)", min_value=200, max_value=1500, value=500, step=10)
-    inclination = st.slider("Inclinaison (°)", min_value=0.0, max_value=180.0, value=30.0, step=5.0)
+    inclination = st.slider("Inclination (°)", min_value=0.0, max_value=180.0, value=30.0, step=5.0)
 
 with col2:
-    st.subheader("Position et orientation")
+    st.subheader("Position and orientation")
     alpha = st.slider("RA (°)", min_value=0, max_value=360, value=180, step=5)
     delta = st.slider("DEC (°)", min_value=-90, max_value=90, value=30, step=5)
     psi = st.slider("Psi (°)", min_value=0, max_value=180, value=0, step=5)
@@ -244,9 +244,9 @@ try:
         )
         ax.plot(t_global, hdet, label=det_name, linewidth=1)
 
-    ax.set_xlabel("Temps (s)")
+    ax.set_xlabel("Time (s)")
     ax.set_ylabel(r"$h_{\mathrm{det}}$")
-    ax.set_title("Signal gravitationnel mesuré par les trois détecteurs")
+    ax.set_title("Gravitational signal measured by the three detectors")
     ax.set_xlim(0, t_offset + tf + 0.05)
     ax.legend()
     ax.grid(True)
@@ -255,4 +255,4 @@ try:
     plt.close(fig)
 
 except Exception as e:
-    st.error(f"Erreur dans les paramètres (vérifie le format de la date) : {e}")
+    st.error(f"Error in parameters : {e}")
