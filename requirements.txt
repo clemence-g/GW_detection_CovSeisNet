@@ -9,3 +9,7 @@ obspy
 covseisnet
 ipywidgets
 streamlit
+
+# Note: PyCBC requires Linux, macOS, or WSL (Windows Subsystem for Linux)
+# Uncomment below or run: pip install pycbc
+# pycbc
