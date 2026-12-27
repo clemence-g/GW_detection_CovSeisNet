@@ -1,0 +1,11 @@
+numpy<2.0
+scipy
+matplotlib
+astropy<6.1
+gwpy==3.0.13
+gwosc
+pycbc
+obspy
+covseisnet
+ipywidgets
+streamlit
