@@ -375,7 +375,7 @@ def covariance_spec_width(label,stream,f1,f2,window_duration_sec = 0.05,window_s
 
         ax.set_xlabel("Time since beginning of data (s)")
         ax.set_ylabel("Frequency (Hz)")
-        ax.set_title(f"Covariance matrix spectral width for {label}")
+        ax.set_title(f"Spectral width for {label}")
 
         plt.colorbar(img,ax=ax).set_label("Spectral width")
         ax.legend()
@@ -396,7 +396,7 @@ def covariance_spec_width(label,stream,f1,f2,window_duration_sec = 0.05,window_s
 
         ax.set_xlabel("Time since beginning of data (s)")
         ax.set_ylabel(f"Mean spectral width ({f1}-{f2} Hz)")
-        ax.set_title("Temporal evolution of spectral width")
+        ax.set_title("Temporal evolution of mean spectral width")
 
         ax.legend()
         ax.grid()
